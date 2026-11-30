@@ -199,3 +199,6 @@ The comparison between approaches was really helpful.
 Deep dive into OpenCode.
 
 The hands-on practice made the theory click.
+
+
+<!-- updated examples -->
