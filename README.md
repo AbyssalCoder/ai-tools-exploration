@@ -110,3 +110,10 @@ Topics covered today:
 - OSI Model
 - Selection Sort
 - Docker Images
+
+
+## Update — 2026-11-30
+
+Topics covered today:
+- Load Balancers
+- Selection Sort
