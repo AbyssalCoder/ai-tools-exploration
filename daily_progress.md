@@ -193,3 +193,9 @@ Requires sorted input. Time complexity: O(log n).
 Quick session on OpenCommit today.
 
 The comparison between approaches was really helpful.
+
+## 2026-11-30
+
+Deep dive into OpenCode.
+
+The hands-on practice made the theory click.
