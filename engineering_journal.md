@@ -42,3 +42,9 @@ Found a good resource that explained this clearly.
 Went through OpenCommit concepts and examples.
 
 The comparison between approaches was really helpful.
+
+## 2026-12-11
+
+Continued learning about Gemini CLI.
+
+Understanding the 'why' behind this made everything clearer.
