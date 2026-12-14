@@ -117,3 +117,10 @@ Topics covered today:
 Topics covered today:
 - Load Balancers
 - Selection Sort
+
+
+## Update — 2026-12-14
+
+Topics covered today:
+- File Handling
+- Subnetting Basics
