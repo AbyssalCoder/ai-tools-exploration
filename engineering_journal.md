@@ -48,3 +48,9 @@ The comparison between approaches was really helpful.
 Continued learning about Gemini CLI.
 
 Understanding the 'why' behind this made everything clearer.
+
+## 2026-12-19
+
+Practiced Caching with some exercises.
+
+The comparison between approaches was really helpful.
