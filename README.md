@@ -127,3 +127,10 @@ Topics covered today:
 
 
 <!-- indent fix -->
+
+
+## Update — 2026-12-25
+
+Topics covered today:
+- String Questions
+- Factorial
